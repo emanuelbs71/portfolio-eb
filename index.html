@@ -142,11 +142,33 @@ tailwind.config = {
 
 <!-- SOBRE -->
 <section id="sobre" class="py-20 border-t border-line">
-  <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-12 gap-10">
-    <h2 class="md:col-span-5 font-display font-bold text-3xl sm:text-4xl tracking-tight">Precisão técnica a favor da sua marca.</h2>
-    <div class="md:col-span-7 space-y-5 text-mute text-lg max-w-2xl">
-      <p>Muito prazer, sou Emanuel Barbosa. Minha paixão por estruturar soluções me levou à Engenharia Eletrônica e ao desenvolvimento web. Hoje, aplico essa mentalidade exata para criar sites que funcionam como verdadeiros escritórios virtuais para o seu negócio.</p>
-      <p>Acredito que um bom site deve refletir a excelência do seu trabalho: impecável no visual, extremamente rápido no celular e desenhado estrategicamente para guiar o seu visitante até o contato final. Eu cuido da tecnologia complexa para que você foque apenas em atender seus novos clientes.</p>
+  <div class="max-w-6xl mx-auto px-5">
+    
+    <!-- Título no topo -->
+    <h2 class="font-display font-bold text-3xl sm:text-4xl tracking-tight max-w-md mb-10">
+      Precisão técnica a favor da sua marca.
+    </h2>
+
+    <!-- Linha alinhada: Foto à esquerda + Texto à direita -->
+    <div class="grid md:grid-cols-12 gap-10 items-start">
+      
+      <!-- Foto -->
+      <div class="md:col-span-5">
+        <div class="w-full max-w-[240px] aspect-[3/4] rounded-xl overflow-hidden border border-line bg-white/5 shadow-lg">
+          <img 
+            src="images/emanuel.jpg" 
+            alt="Emanuel Barbosa" 
+            class="w-full h-full object-cover object-top"
+          />
+        </div>
+      </div>
+
+      <!-- Texto -->
+      <div class="md:col-span-7 space-y-5 text-mute text-lg max-w-2xl">
+        <p>Muito prazer, sou Emanuel Barbosa. Minha paixão por estruturar soluções me levou à Engenharia Eletrônica e ao desenvolvimento web. Hoje, aplico essa mentalidade exata para criar sites que funcionam como verdadeiros escritórios virtuais para o seu negócio.</p>
+        <p>Acredito que um bom site deve refletir a excelência do seu trabalho: impecável no visual, extremamente rápido no celular e desenhado estrategicamente para guiar o seu visitante até o contato final. Eu cuido da tecnologia complexa para que você foque apenas em atender seus novos clientes.</p>
+      </div>
+
     </div>
   </div>
 </section>
@@ -270,7 +292,7 @@ tailwind.config = {
           <img src="images/print-vittas.png" alt="Print do site VittasTech" class="w-full max-w-md rounded-xl shadow-2xl border border-line hover:scale-105 transition-transform duration-500 object-cover">
         </div>
         <div class="p-8 flex flex-col justify-center">
-          <span class="text-sm text-em font-medium">Projeto em destaque</span>
+          <span class="text-sm text-em font-medium">Cliente Ativo</span>
           <h3 class="mt-2 font-display font-bold text-2xl">VittasTech</h3>
           <p class="mt-3 text-mute">Site corporativo institucional de alta exigência técnica, com navegação fluida, design moderno e comunicação clara da proposta da empresa.</p>
           <a href="https://vittastech.com.br" target="_blank" rel="noopener" class="btn btn-ghost mt-6 self-start inline-flex border border-line px-5 py-2.5 rounded-xl text-sm">Visitar vittastech.com.br</a>
@@ -278,6 +300,19 @@ tailwind.config = {
       </article>
 
       <!-- Case 2 -->
+      <article class="card lg:col-span-3 grid md:grid-cols-2 rounded-2xl border border-line bg-surface overflow-hidden">
+        <div class="relative min-h-[240px] bg-gradient-to-br from-[#0b3b3f] via-[#0F172A] to-[#0a2a22] p-8 flex items-center justify-center" role="img">
+          <img src="images/Captura-rosevi.png" alt="Print do site VittasTech" class="w-full max-w-md rounded-xl shadow-2xl border border-line hover:scale-105 transition-transform duration-500 object-cover">
+        </div>
+        <div class="p-8 flex flex-col justify-center">
+          <span class="text-sm text-em font-medium">Cliente Ativo</span>
+          <h3 class="mt-2 font-display font-bold text-2xl">Rosevi</h3>
+          <p class="mt-3 text-mute">Site vitrine de estética criativa e profissional, com navegação fluida, visual moderno e apresentação estratégica de soluções em captação de vídeo, cobertura de eventos e gestão de redes sociais.</p>
+          <a href="https://rosevi.com.br" target="_blank" rel="noopener" class="btn btn-ghost mt-6 self-start inline-flex border border-line px-5 py-2.5 rounded-xl text-sm">Visitar rosevi.com.br</a>
+        </div>
+      </article>
+
+      <!-- Case 3 -->
       <article class="card lg:col-span-3 grid md:grid-cols-2 rounded-2xl border border-line bg-surface overflow-hidden">
         <div class="relative min-h-[240px] bg-gradient-to-br from-[#1b2540] via-[#111a2e] to-[#2a2412] p-8 flex items-center justify-center md:order-2" role="img">
           <img src="images/print-macedo.png" alt="Print da Landing Page Macedo & Associados" class="w-full max-w-md rounded-xl shadow-2xl border border-line hover:scale-105 transition-transform duration-500 object-cover">
@@ -291,7 +326,7 @@ tailwind.config = {
         </div>
       </article>
 
-      <!-- Case 3 -->
+      <!-- Case 4 -->
       <article class="card lg:col-span-3 grid md:grid-cols-2 rounded-2xl border border-line bg-surface overflow-hidden">
         <div class="relative min-h-[240px] bg-gradient-to-br from-[#2a2622] via-[#1a1a1c] to-[#0F172A] p-8 flex items-center justify-center" role="img">
           <img src="images/capaarquitetura.png" alt="Print do site Studio Atelier" class="w-full max-w-md rounded-xl shadow-2xl border border-line hover:scale-105 transition-transform duration-500 object-cover">
